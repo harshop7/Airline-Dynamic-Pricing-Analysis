@@ -97,7 +97,7 @@ Generated insights that can support pricing optimization, demand forecasting, an
 ## 📷 Dashboard Preview
 
 Example:
-[Dashboard Preview](https://github.com/harshop7/Airline-Dynamic-Pricing-Analysis/blob/main/dashboard_snapshot.png)
+[Dashboard Preview](https://github.com/harshop7/Airline-Dynamic-Pricing-Analysis/blob/main/dashboard.png)
 
 ---
 
